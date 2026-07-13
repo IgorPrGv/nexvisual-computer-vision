@@ -216,3 +216,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project outputs and local runtime state
+**/output/
+**/outputs/
+**/runs/
+**/Ultralytics/
+**/ultralytics_config/
+**/output_*.avi
+**/output_*.mp4
+**/output_*.mov
+**/output_*.jpeg
+**/output_*.jpg
